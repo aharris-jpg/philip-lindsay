@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusive: Phillip Lindsay talks Jeremiyah Love, J.K. Dobbins, Shedeur Sanders and More</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --surface:#F4F7F8;
+    --surface-2:#EDF1F3;
+    --ink:#0F1519;
+    --muted:#5C6771;
+    --green:#0FB86B;
+    --green-deep:#0A8F52;
+    --line:#E4E8EB;
+    --maxw:760px;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:18px;
+    line-height:1.68;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+  /* ---- Masthead ---- */
+  .masthead{
+    border-bottom:1px solid var(--line);
+    padding:20px 0 18px;
+    margin-bottom:44px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .brand{
+    font-family:"Archivo",sans-serif;
+    font-weight:900;
+    letter-spacing:-.02em;
+    text-transform:uppercase;
+    font-size:19px;
+    display:flex;align-items:center;gap:9px;
+    color:var(--ink);
+  }
+  .brand .mark{
+    width:26px;height:26px;border-radius:6px;
+    background:var(--green);
+    display:grid;place-items:center;
+    color:#06110B;font-weight:900;font-size:17px;
+    font-family:"Archivo",sans-serif;
+  }
+  .brand .green{color:var(--green);}
+  .masthead .kicker{
+    font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---- Header ---- */
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:12px;
+    color:var(--green);margin:0 0 18px;
+  }
+  .eyebrow::before{content:"";width:22px;height:3px;background:var(--green);border-radius:2px;}
+  h1{
+    font-family:"Archivo",sans-serif;
+    font-weight:900;
+    line-height:1.03;
+    letter-spacing:-.02em;
+    font-size:clamp(34px,6.8vw,56px);
+    margin:0 0 20px;
+    text-wrap:balance;
+  }
+  .dek{font-size:20px;line-height:1.55;color:var(--muted);margin:0 0 26px;}
+  .byline{
+    font-size:13px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;
+    color:var(--muted);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:13px 0;display:flex;flex-wrap:wrap;gap:6px 16px;
+  }
+  .byline b{color:var(--ink);font-weight:700;}
+
+  /* ---- Key findings ---- */
+  .findings{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:28px 30px 22px;
+    margin:40px 0;
+  }
+  .findings h2{
+    font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;
+    letter-spacing:.02em;font-size:20px;margin:0 0 18px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .findings h2::before{content:"";width:10px;height:20px;background:var(--green);border-radius:3px;}
+  .findings ul{list-style:none;margin:0;padding:0;}
+  .findings li{
+    position:relative;padding:12px 0 12px 26px;border-top:1px solid var(--line);
+    font-size:16px;line-height:1.5;color:var(--ink);
+  }
+  .findings li:first-child{border-top:none;}
+  .findings li::before{
+    content:"";position:absolute;left:0;top:19px;
+    width:8px;height:8px;background:var(--green);border-radius:2px;transform:rotate(45deg);
+  }
+  .findings b{color:var(--green);font-weight:700;}
+
+  /* ---- Article body ---- */
+  article p{margin:0 0 22px;color:#2E3942;}
+  .lede{color:var(--ink);}
+  .lede::first-letter{
+    font-family:"Archivo",sans-serif;font-weight:900;float:left;
+    font-size:70px;line-height:.8;padding:8px 12px 0 0;color:var(--green);
+  }
+
+  /* ---- Section nameplate ---- */
+  .plate{margin:52px 0 24px;padding-top:28px;border-top:1px solid var(--line);}
+  .plate .tag{
+    display:inline-block;text-transform:uppercase;letter-spacing:.1em;font-weight:700;
+    font-size:11px;color:var(--green-deep);background:rgba(15,184,107,.09);
+    border:1px solid rgba(15,184,107,.28);padding:5px 11px;border-radius:100px;margin-bottom:14px;
+  }
+  .plate h3{
+    font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.01em;
+    font-size:clamp(24px,4.4vw,32px);line-height:1.08;margin:0;color:var(--ink);
+  }
+
+  /* ---- Pull quote ---- */
+  blockquote{
+    margin:28px 0;padding:20px 24px;background:var(--surface);
+    border-left:4px solid var(--green);border-radius:0 10px 10px 0;
+    font-size:21px;line-height:1.5;font-weight:500;color:var(--ink);
+  }
+  blockquote cite{
+    display:block;margin-top:14px;font-style:normal;text-transform:uppercase;
+    letter-spacing:.09em;font-size:12px;font-weight:700;color:var(--green);
+  }
+
+  /* ---- Footer ---- */
+  footer{
+    margin:60px 0 40px;padding-top:22px;border-top:1px solid var(--line);
+    font-size:12px;letter-spacing:.04em;color:var(--muted);line-height:1.7;
+  }
+  footer .rg{
+    display:inline-block;margin-top:10px;padding:6px 12px;border:1px solid var(--line);
+    border-radius:100px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);
+  }
+  footer .rg b{color:var(--green);}
+
+  a{color:var(--green);}
+  a:focus-visible,li:focus-visible{outline:2px solid var(--green);outline-offset:3px;}
+
+  @media (max-width:520px){
+    body{font-size:17px;}
+    .wrap{padding:0 18px;}
+    .findings{padding:24px 20px 18px;}
+    blockquote{font-size:19px;padding:18px 20px;}
+    .masthead .kicker{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="brand"><span class="mark">A</span>Action<span class="green">&nbsp;Network</span></div>
+    <span class="kicker">Exclusive Interview</span>
+  </div>
+
+  <header>
+    <p class="eyebrow">NFL · Exclusive</p>
+    <p class="dek">The former undrafted Pro Bowler, now a Denver radio host, sizes up the 2026 season, from rookie expectations to the Browns' QB battle and what really makes Jonathan Taylor tick.</p>
+  </header>
+
+  <section class="findings" aria-label="Key findings">
+    <h2>The Takeaways</h2>
+    <ul>
+      <li><b>Jeremiyah Love (Cardinals, No. 3 overall):</b> Lindsay sets the rookie bar high: a Pro Bowl nod and a 1,000-plus-yard season should be the expectation, not the ceiling.</li>
+      <li><b>J.K. Dobbins (Broncos):</b> The confidence is welcome, but "talk is cheap." The only thing left is proving he can finally stay healthy.</li>
+      <li><b>Jaylen Waddle (Broncos):</b> Another 1,000-yard season projected, and his relentless competitiveness should sharpen the whole roster, starting with corner Riley Moss.</li>
+      <li><b>Deion Sanders &amp; Colorado:</b> The hype has worn off after a 3-9 year. Lindsay likes the Brennan Marion hire and the pivot to hungry small-school transfers.</li>
+      <li><b>Shedeur Sanders (Browns):</b> Lindsay believes the draft slide "humbled" him, and expects him to beat out Deshaun Watson for the starting job.</li>
+      <li><b>Jonathan Taylor (Colts):</b> His greatness is rooted in humility: an All-Pro still asking backups how to get better and stay healthy.</li>
+    </ul>
+  </section>
+
+  <article>
+    <p class="lede">Phillip Lindsay might be the most improbable rookie Pro Bowler of all-time.</p>
+
+    <p>The running back went undrafted out of the University of Colorado in 2018, but didn’t simply make the cut with the Broncos. He immediately ascended to a starring role, rushing for 1,037 yards and nine touchdowns at 5.4 yards per carry in his debut campaign.</p>
+
+    <p>If he could do it under those circumstances, Lindsay says the expectation should be for Jeremiyah Love to make the Pro Bowl as a rookie with the Cardinals this year.</p>
+
+    <blockquote>“If you get drafted third overall, that man better go to the Pro Bowl. That should be the expectation. They’re drafting you that high because they believe you can come in and make some noise. They think you can be that dynamic running back that changes the whole offense. This isn’t, ‘Oh, he’s going to take his time.’ You can’t do that when you’re drafted No. 3 overall.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lions star Jahmyr Gibbs is the most recent rookie running back to make the Pro Bowl, doing so in 2023. Alvin Kamara (2017), Ezekiel Elliott (2016) and Todd Gurley (2015) are among the other running backs who made a Pro Bowl right out of the gate.</p>
+
+    <p>Lindsay says Love is the right prospect in the right situation to deliver immediate success.</p>
+
+    <blockquote>“I love his run-style. The man has a lot of wiggle. He’s very explosive. He’s very patient. He can catch out of the backfield. The man has it all, and he’s with a team that has drafted him so high. What does that mean? It’s telling you they have a vision for him. You need a team that is going to get you involved.
+
+    “And not just running up the middle. We are going to be creative with you. We’re going to get pullers in front of you to give you an opportunity to be one-on-one with the safety. We’re going to be creative with the pass game out in space, so that you can bring your superpower to our team.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay forecasts a 1,000-yard season for Love as a rookie, but cautions that he must turn potential into production in the NFL.</p>
+
+    <blockquote>“The man should go over 1,000 yards, with 17 games and the touches he’s going to get. High praise for Jeremiyah Love, but he has to go out there now and go do it. Nobody’s going to bend over and kiss your butt. You’ve got to go earn every yard you get, and earn respect in this league by going out there and making those plays.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <div class="plate">
+      <span class="tag">On J.K. Dobbins · Broncos RB</span>
+      <h3>Dobbins must back up strong words on field</h3>
+    </div>
+
+    <p>Broncos running back J.K. Dobbins turned some heads with a confident screed last month: that he would stay healthy and lead the NFL in rushing in 2026.</p>
+
+    <p>Dobbins averaged 77.2 rushing yards per game on 5.0 yards per carry last season, so the production wasn’t the problem. But he only played in 10 games due to a Lisfranc injury, the continuation of an injury pattern that has plagued Dobbins his entire career.</p>
+
+    <p>Lindsay says the inner belief from Dobbins is admirable, but doesn’t think those boasts should have been spoken publicly.</p>
+
+    <blockquote>“I do love the confidence. I don’t think he had to go out there and call his shot like that, but I also understand he’s been hearing this from everybody. From national radio to here in Colorado, that this man can’t stay healthy. The truth is, when he is healthy, he’s very productive and really, really good as a running back. There’s no doubt about that.
+
+    “Last year, my man would have been a top running back in the league because he was in such a groove. But for J.K., talk is cheap at this point. He has to go out there and prove to the world that you truly can stay healthy.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay is currently a radio analyst for 104.3 The Fan in Denver, but his critique holds more weight because he played the same position as Dobbins and knows the challenge of keeping the body healthy in a violent game.</p>
+
+    <blockquote>“Me, personally, how would I have addressed it? I wouldn’t say anything. I would have that in my head, that this is my goal. Because the fact of the matter is, it’s hard to stay healthy in this league, and a lot of it has to do with luck.
+
+    “You can put in so much work on your knees and ankles, but everybody has the same joints, the same ligaments. If it’s hit the right way, it’s going to tear. So, yes, you’re putting in the work, putting the proper food in your body, getting the proper rest, and then you have to pray that this is your year.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <div class="plate">
+      <span class="tag">On Jaylen Waddle · Broncos WR</span>
+      <h3>Ex-teammate Waddle a fierce competitor</h3>
+    </div>
+
+    <p>Lindsay played alongside new Broncos wide receiver Jaylen Waddle with the Dolphins in 2021.</p>
+
+    <p>Waddle is expected to give the offense an extra dimension this season, and when asked for insight about the pass-catcher’s personality, Lindsay said his ex-teammate has established himself as an elite weapon because of his unwavering drive to succeed.</p>
+
+    <blockquote>“He has a great personality and he’s always smiling, but he’s a competitor. Once he steps onto that football field, he wants to win every rep. Waddle is 5-9, 184 pounds, but he plays like he’s 6-4, 220 pounds. He’s never scared to catch a ball down the middle. He’s always looking to break that tackle.
+
+    “He has the speed, agility and quickness to take a screen that may look like a 3-yard gain, and turn it into a 60-yard explosive touchdown. We’ve seen that multiple times throughout his career. His route-running ability is crazy. Adding Waddle to the mix, it’s going to be a breath of fresh air to this fanbase, and for Bo Nix it’s another weapon.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay is penciling Waddle in for another 1,000-yard season, and said he’s going to bring other benefits to the Broncos, particularly for one player who will face him in coverage throughout camp.</p>
+
+    <blockquote>“Waddle is the type of guy you want in your building. Straight football. Great with the players, always laughing, always having fun. But he will also push you on that football field. Everybody around Waddle will get better because of him. Specifically somebody like Riley Moss, who struggled last year.
+
+    “Riley has the best type of opportunity to get better, because now he gets to go against a big-bodied receiver like Courtland Sutton, and a shifty receiver like Waddle who you have to stay with and work on your technique. When you get into these games, it will be a lot easier for him.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <div class="plate">
+      <span class="tag">On Deion Sanders · Colorado</span>
+      <h3>Hype has worn off with Deion Sanders at Colorado</h3>
+    </div>
+
+    <p>Lindsay is one of the more decorated players in the history of the University of Colorado, setting a school record for career yards from scrimmage.</p>
+
+    <p>He was on the Buffaloes before Deion Sanders came to town, and like everyone else, enjoyed the buzz from the early days featuring Shedeur Sanders and Travis Hunter.</p>
+
+    <p>But Coach Prime went just 3-9 a season ago, as the results didn’t match the bravado.</p>
+
+    <blockquote>“All that hype, it wears off. You’ve got to win games now. That’s how you keep butts in the seats and that’s how you make more money. So for Deion now, what do you do? Your back is against the wall and you’ve got to do something more than just talk.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay is happy with the direction of the program. He thought the hire of Brennan Marion as offensive coordinator was a smart one.</p>
+
+    <blockquote>“Brennan Marion is going to be a great pickup when it comes to that go-go offense. He’s going to finally try to get a run-game going. When you see all these great colleges -- Texas, Ohio State -- they can run the ball. You need to have the offensive and defensive line, of course, because they’re the heart of the team, and you need the run game. I love that they brought in Brennan Marion because I think it’s going to be a change of pace. I think they’re going to start running the ball a lot more.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay also believes the recruiting philosophy of pinpointing smaller-school transfer prospects will turn out well.</p>
+
+    <blockquote>“The biggest thing I love that the Buffs did this year was not go for those big-name players that couldn’t make it in Texas or Alabama. The four-stars that couldn’t cut it and are now trying to find different homes. There’s a reason why they didn’t make it on Alabama and Texas. You don’t want to just bring them in because they have a name or a star by them.
+
+    “I love that they went to these so-called lower divisions schools like DI-AA and got the best players from those divisions, bringing up and rewarding them for what they’ve done. Those type of players know they’re not going to get $1 million, but maybe it’s $75,000 or $100,000, more than they’ve ever had, and now they’re coming up there to a bigger conference. They’re going to play harder. It’s not just about the money for them. It’s about the opportunity to play football.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <div class="plate">
+      <span class="tag">On Shedeur Sanders · Browns QB</span>
+      <h3>‘Humbled’ Shedeur Sanders will win Browns’ QB competition</h3>
+    </div>
+
+    <p>Lindsay had a draft drop coming out of Colorado, as he wasn’t selected at all in 2018.</p>
+
+    <p>So he knows what fellow Buffaloes product Shedeur Sanders dealt with last year when he was a fifth-round pick after being a projected first-rounder.</p>
+
+    <p>Sanders will enter his second year in a battle with Deshaun Watson to be the Browns’ starting quarterback, and Lindsay expects recent adversity to help Sanders come out on top.</p>
+
+    <blockquote>“Everybody at some point in their life, they get humbled. They get brought back down to reality. I think that it was a learning lesson for him. It’s not a good feeling. The worst feeling I ever felt was the three days during the draft when I did not get drafted. You’re sitting there questioning yourself like, ‘Why doesn’t anyone want me?’
+
+    “It puts you in a situation where you don’t want to feel that way, and you’re going to work as hard as possible to change people’s minds, and never put yourself in that situation again. So I think for Shedeur, you’re going to get the best version of him this year.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay says Sanders proved as a rookie that he shouldn’t have been drafted later than so many other quarterbacks, and that he is talented enough to be a long-term NFL starter.</p>
+
+    <blockquote>“He will beat out Deshaun Watson. I truly think he can beat out Deshaun Watson. He’s young. He has very good talent. He’s smart. He just has to go out there and stay consistent.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>The draft drop seemed to be in part because of character concerns, and Lindsay said it’s vital for Sanders’ leadership to shine through during the competition.</p>
+
+    <blockquote>“You have people that want you to succeed, and you have a lot of people that want you to fail. It forces you to go to work every single day and be as good as possible. Everything might not go your way, but you’ve got to stay consistent. That’s life. That’s football. That’s how you become really good in the league. Consistency.
+
+    “What can you do in Week 4 during camp? Not Week 1 when everybody is fresh. The dog days when nobody wants to be out there. Can you be the same version of yourself? If Shedeur can do that, be that leader and elevate people around him, he’ll be just fine.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <div class="plate">
+      <span class="tag">On Jonathan Taylor · Colts RB</span>
+      <h3>Lindsay details secrets to Jonathan Taylor’s greatness</h3>
+    </div>
+
+    <p>Lindsay’s final NFL stop was with the Colts in 2022, where he served as a backup to Jonathan Taylor.</p>
+
+    <p>The All-Pro running back had already established himself as a star by then, so Lindsay was impressed by the way Taylor went about his business.</p>
+
+    <blockquote>“One thing about Jonathan Taylor is, he listens to everybody. J.T. would listen to everything thrown his way, from what the coaches wanted from him, to players like myself. He would ask questions about how to take care of his body. You don’t have to do that when you’re Jonathan Taylor.
+
+    “The year before I got there, the man almost went for 2,000 yards. The next year I get there, and he’s talking about, ‘Hey, Phil, how can I get better? Hey Phil, what can I do to make sure I stay healthy?’ Doing stuff like that means he cares, and that he’s not bigger than the game.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Taylor is fresh off his third Pro Bowl appearance after rushing 323 times for 1,585 yards and a league-leading 18 touchdowns in 2025.</p>
+
+    <p>Lindsay said Taylor is a special back in that he’s a mixture of both a speed guy and a bruiser.</p>
+
+    <blockquote>“J.T. is 225 pounds but he can run like he’s 190 with the speed he has. Or run like he’s 250 (in short yardage). He’s very explosive, very twitchy, very patient. He’s a freak of nature. It pays off. It’s why you see so much success from Jonathan Taylor.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <div class="plate">
+      <span class="tag">On His New Career · 104.3 The Fan</span>
+      <h3>Transition to radio has been “a great adventure”</h3>
+    </div>
+
+    <p>Countless NFL players have transitioned to podcasts after their playing days, but Lindsay took the more traditional media route by joining Denver’s top sports radio station, 104.3 The Fan, in 2023.</p>
+
+    <p>He co-hosts The Drive alongside Zach Bye from 2-6 p.m. every weekday, where he doesn’t just talk about the NFL, but every sport in action-packed Colorado.</p>
+
+    <blockquote>“When I first got involved, I was like, ‘What did I get myself into?’ It was a lot of sitting down and a lot of researching. It was a lot of getting in tune with what was going on in hockey and basketball. Not just football. And with hockey and basketball, that’s 82 games. Every single night, something is going on, and you’ve got to be in tune to it so you can react the next day. When I first got going, it was a lot.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>There was one other major obstacle for Lindsay: the FCC.</p>
+
+    <blockquote>“I cussed a lot. That was a thing for me. On podcasts you can get away with it. It’s a little bit more laid-back. But on the radio, there are rules. You can say ass but you can’t say f---. If you do, there’s a dump button, and then it’s a 15-second delay if you dump the button. When I first started I had a couple slip-ups. So it’s more buttoned up. You want to still be yourself, but there are rules to this.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+    <p>Lindsay said The Drive was No. 1 in the ratings for all stations in the Denver market last year, which included the FM music channels. He said the success of the Broncos has helped, but he’s also taken great pride in improving his craft to keep listeners coming back.</p>
+
+    <blockquote>“It’s been a journey, man, a great journey. An eye-opening journey. It’s been very competitive, because you’re still going against different stations in Colorado. Everybody is battling with the ratings and everything. It brought an edge to me, like, ‘I need to get better.’ I want to continue to work on my craft like it’s football, because it’s still a performance-based business. If you don’t perform, you’re not going to be there.”
+    <cite>Phillip Lindsay</cite></blockquote>
+
+  </article>
+
+</div>
+</body>
+</html>
